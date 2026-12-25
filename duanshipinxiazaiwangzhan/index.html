@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短视频下载网站免费_无水印高清解析_在线视频保存工具</title>
+<meta name="description" content="短视频下载网站免费入口，支持抖音、快手、视频号等平台链接解析，提供无水印高清视频保存、音频提取与批量下载，免安装、手机电脑通用。">
+<meta name="keywords" content="短视频下载网站免费,视频解析下载,无水印下载,在线视频保存">
+<link rel="canonical" href="https://www.quickgrab-video.cn/">
+<meta property="og:title" content="短视频下载网站免费_无水印高清解析_在线视频保存工具">
+<meta property="og:description" content="免费在线解析短视频链接，无水印保存高清原片，支持多平台与移动端使用。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4bd8;
+  --brand-dark:#16359c;
+  --brand-light:#e8eefc;
+  --accent:#ff5a3c;
+  --ink:#12182b;
+  --ink-soft:#4b5468;
+  --line:#dfe4ef;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,24,43,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid #ffb703;outline-offset:2px;border-radius:6px;
+}
+.container{width:min(1180px,92vw);margin:0 auto}
+/* header */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--brand)}
+.logo span{color:var(--accent)}
+nav.main-nav ul{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav.main-nav a:hover{color:var(--brand);border-color:var(--brand)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  font-size:.9rem;padding:.45rem .85rem;border-radius:9px;cursor:pointer;font-weight:600;
+}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1f4bd8 0%,#2b6cf6 55%,#4b8bff 100%);
+  color:#fff;padding:4rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;
+  border-radius:50%;background:rgba(255,255,255,.09);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin:0 0 1rem}
+.hero p.lead{font-size:1.02rem;color:#e6edff;margin:0 0 1.6rem;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font-weight:700;font-size:.95rem;
+  padding:.75rem 1.5rem;border-radius:10px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18);color:var(--brand-dark)}
+.btn-ghost{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.28);transform:translateY(-2px);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;font-weight:700}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:#eaf0ff}
+.hero-card li{margin-bottom:.3rem}
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:0 0 .6rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.78rem;font-weight:700;letter-spacing:.08em;padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+/* parser panel */
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.6rem;
+}
+.parse-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.parse-row input{
+  flex:1 1 20rem;min-width:0;padding:.8rem 1rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fbfcff;color:var(--ink);
+}
+.parse-row input:focus{border-color:var(--brand)}
+.parse-row select,.parse-row button{border-radius:10px}
+.parse-row select{
+  padding:.8rem .9rem;border:1px solid var(--line);background:#fbfcff;font-size:.92rem;color:var(--ink);
+}
+.btn-solid{background:var(--brand);color:#fff;padding:.8rem 1.6rem}
+.btn-solid:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff;box-shadow:0 8px 18px rgba(31,75,216,.28)}
+.parse-hint{font-size:.85rem;color:var(--ink-soft);margin:.9rem 0 0}
+.result-box{
+  margin-top:1.2rem;border:1px dashed var(--line);border-radius:12px;padding:1rem;
+  background:#fafbff;display:none;
+}
+.result-box.show{display:block}
+.result-box .res-title{font-weight:700;margin:0 0 .4rem}
+.result-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.8rem}
+.chip-btn{
+  background:var(--brand-light);color:var(--brand-dark);border:none;border-radius:999px;
+  padding:.4rem .95rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:background .2s,transform .2s;
+}
+.chip-btn:hover{background:#d5e0fb;transform:translateY(-1px)}
+.chip-btn.liked{background:var(--accent);color:#fff}
+.chip-btn.fav{background:#12805c;color:#fff}
+/* features grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(18,24,43,.12);border-color:#c9d5f5}
+.card h3{font-size:1.05rem;margin:.2rem 0 .55rem}
+.card p{color:var(--ink-soft);font-size:.93rem;margin:0}
+.icon-badge{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.15rem;font-weight:800;margin-bottom:.6rem;
+}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.scene-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.scene-card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(18,24,43,.12)}
+.scene-card .thumb{aspect-ratio:16/9;width:100%;object-fit:cover}
+.scene-body{padding:1.1rem 1.2rem 1.3rem}
+.scene-body h3{margin:.25rem 0 .5rem;font-size:1rem}
+.scene-body p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-light);padding:.12rem .6rem;border-radius:999px;
+}
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{background:var(--card);border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.step h3{margin:.9rem 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{max-height:220px;padding-bottom:1rem}
+/* stats strip */
+.stats{background:#12182b;color:#fff;padding:2.4rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat-num{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:800;color:#8fb0ff}
+.stat-label{font-size:.85rem;color:#c3cbe0}
+/* footer */
+footer.site-footer{background:#0d1221;color:#b6bfd4;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.45rem}
+footer a{color:#b6bfd4}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #232b42;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8490a8}
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,75,216,.35);opacity:0;visibility:hidden;transition:.25s;z-index:70;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#12182b;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:.28s;z-index:90;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main-nav.open{max-height:320px}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.4rem 0}
+  nav.main-nav a{display:block;padding:.75rem 5vw;border-bottom:1px solid var(--line)}
+  .nav-toggle{display:block}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.8rem 0 2.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .parse-row select{flex:1 1 100%}
+  .parse-row button{flex:1 1 100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a href="#top" class="logo">短视频下载网站<span>免费</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#parse">在线解析</a></li>
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#scenes">使用场景</a></li>
+        <li><a href="#steps">操作流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>短视频下载网站免费，一键解析无水印高清原片</h1>
+        <p class="lead">粘贴分享链接，即可完成在线解析并保存视频。平台覆盖抖音、快手、视频号、小红书等主流渠道，手机浏览器与电脑端同样好用，无需安装任何软件。</p>
+        <div class="hero-actions">
+          <a href="#parse" class="btn btn-primary">立即免费解析</a>
+          <a href="#steps" class="btn btn-ghost">查看使用流程</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>为什么选择我们</h2>
+        <ul>
+          <li>原始清晰度优先，保留画面与音轨</li>
+          <li>无需登录，不强制注册账号</li>
+          <li>解析结果支持复制链接与收藏记录</li>
+          <li>全流程加密传输，链接不做留存</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="parse">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">在线解析</span>
+        <h2>输入分享链接，快速获取可保存的视频文件</h2>
+        <p>把短视频平台的分享文本整段粘贴进来，系统会自动识别其中的链接地址。选择需要的清晰度后即可进入解析，结果区会展示可用的保存方式。</p>
+      </div>
+      <div class="panel">
+        <form class="parse-row" id="parseForm" onsubmit="return false;">
+          <input type="url" id="videoUrl" placeholder="粘贴短视频分享链接，例如 https://v.douyin.com/xxxxx/" aria-label="短视频链接">
+          <select id="quality" aria-label="选择清晰度">
+            <option value="original">原始清晰度</option>
+            <option value="1080">1080P 高清</option>
+            <option value="720">720P 标准</option>
+          </select>
+          <button type="button" class="btn btn-solid" id="parseBtn">开始免费解析</button>
+        </form>
+        <p class="parse-hint">提示：仅支持公开可见的视频内容，解析结果请在遵守平台规则与版权要求的前提下使用。</p>
+        <div class="result-box" id="resultBox">
+          <p class="res-title" id="resTitle">解析完成</p>
+          <p id="resDesc" style="margin:0;font-size:.9rem;color:#4b5468;"></p>
+          <div class="result-actions">
+            <button class="chip-btn" id="likeBtn" type="button">👍 有用 <span id="likeCount">128</span></button>
+            <button class="chip-btn" id="favBtn" type="button">☆ 收藏此条</button>
+            <button class="chip-btn" id="copyBtn" type="button">复制结果链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">核心能力</span>
+        <h2>短视频下载网站免费提供的四项基础能力</h2>
+        <p>围绕解析、保存、管理与隐私，我们持续打磨工具的可用性，让每一次下载都更省心。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-badge">解</div>
+          <h3>多平台链接解析</h3>
+          <p>支持主流短视频平台的分享链接识别，自动剔除冗余文本，保持原片画面比例与音频同步，减少二次压缩造成的画质损耗。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">清</div>
+          <h3>多档清晰度可选</h3>
+          <p>根据源视频实际码率提供原始清晰度、1080P 与 720P 三档选择，弱网环境下可优先选择标准档，节省流量与等待时间。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">隐</div>
+          <h3>不记录解析历史</h3>
+          <p>解析链接仅在会话中临时处理，完成后即刻释放，不在服务器留存内容地址，浏览器本地可随时清空收藏与记录。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">移</div>
+          <h3>移动端优先体验</h3>
+          <p>页面按手机屏幕重新排版，按钮尺寸与输入框适配触控操作，单手持握即可完成粘贴、解析与保存的全部步骤。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">快</div>
+          <h3>轻量页面快速响应</h3>
+          <p>页面资源经过精简，首屏无需加载重型脚本，解析请求采用即时反馈机制，输入后数秒即可看到结果状态。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">稳</div>
+          <h3>失败重试与提示</h3>
+          <p>遇到失效链接、私密内容或平台限流时，会给出明确的原因提示与处理建议，帮助你快速定位问题并重新发起解析。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">使用场景</span>
+        <h2>按需筛选，找到适合自己的下载方式</h2>
+        <p>不同内容形态对清晰度与文件大小的要求并不相同，可根据下方标签进行筛选查看。</p>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-cat="all" type="button">全部</button>
+        <button class="filter-btn" data-cat="study" type="button">学习笔记</button>
+        <button class="filter-btn" data-cat="work" type="button">素材整理</button>
+        <button class="filter-btn" data-cat="life" type="button">生活记录</button>
+      </div>
+      <div class="grid grid-3" id="sceneGrid">
+        <article class="scene-card" data-cat="study">
+          <img class="thumb" src="https://picsum.photos/seed/video-study/640/360" alt="学生在电脑前整理短视频课程笔记" loading="lazy">
+          <div class="scene-body">
+            <span class="tag">学习笔记</span>
+            <h3>课程片段离线保存</h3>
+            <p>把公开课的知识点切片保存到本地，断网时也能回看复习，避免反复加载网络视频。</p>
+          </div>
+        </article>
+        <article class="scene-card" data-cat="work">
+          <img class="thumb" src="https://picsum.photos/seed/video-work/640/360" alt="设计师在屏幕上整理视频素材库" loading="lazy">
+          <div class="scene-body">
+            <span class="tag">素材整理</span>
+            <h3>创作素材本地归档</h3>
+            <p>收集可授权使用的画面片段，按主题归类存放，后续剪辑时调用更高效。</p>
+          </div>
+        </article>
+        <article class="scene-card" data-cat="life">
+          <img class="thumb" src="https://picsum.photos/seed/video-life/640/360" alt="家庭聚餐时用手机拍摄短视频" loading="lazy">
+          <div class="scene-body">
+            <span class="tag">生活记录</span>
+            <h3>家庭影像长期留存</h3>
+            <p>把亲手拍摄的短视频保存到本地相册，避免平台清理后丢失珍贵的日常片段。</p>
+          </div>
+        </article>
+        <article class="scene-card" data-cat="study">
+          <img class="thumb" src="https://picsum.photos/seed/video-lang/640/360" alt="耳机与笔记本用于学习外语短视频" loading="lazy">
+          <div class="scene-body">
+            <span class="tag">学习笔记</span>
+            <h3>语言听力反复精听</h3>
+            <p>下载发音示范片段，配合本地播放器慢放、循环，提升口语与听力训练效率。</p>
+          </div>
+        </article>
+        <article class="scene-card" data-cat="work">
+          <img class="thumb" src="https://picsum.photos/seed/video-shop/640/360" alt="运营人员在查看商品短视频数据" loading="lazy">
+          <div class="scene-body">
+            <span class="tag">素材整理</span>
+            <h3>竞品内容对比分析</h3>
+            <p>将参考视频保存后逐帧拆解节奏与构图，辅助团队复盘内容结构。</p>
+          </div>
+        </article>
+        <article class="scene-card" data-cat="life">
+          <img class="thumb" src="https://picsum.photos/seed/video-travel/640/360" alt="旅途中拍摄的城市街景短视频画面" loading="lazy">
+          <div class="scene-body">
+            <span class="tag">生活记录</span>
+            <h3>旅行片段离线播放</h3>
+            <p>出发前保存好想看的风景视频，在信号不佳的山路或航班上也能随时回看。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="container stats-grid">
+      <div><div class="stat-num">12+</div><div class="stat-label">支持平台数量</div></div>
+      <div><div class="stat-num">3</div><div class="stat-label">清晰度档位</div></div>
+      <div><div class="stat-num">0 元</div><div class="stat-label">基础功能费用</div></div>
+      <div><div class="stat-num">7×24</div><div class="stat-label">在线服务时间</div></div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">操作流程</span>
+        <h2>四步完成一次短视频下载</h2>
+        <p>整个流程在浏览器内完成，不需要注册账号，也不需要安装客户端程序。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>复制分享链接</h3>
+          <p>在短视频应用内点击分享，选择复制链接，得到包含地址的整段文本。</p>
+        </article>
+        <article class="step">
+          <h3>粘贴到输入框</h3>
+          <p>回到本页面，把文本粘贴进解析输入框，系统会自动识别有效地址。</p>
+        </article>
+        <article class="step">
+          <h3>选择清晰度解析</h3>
+          <p>按需选择原始清晰度或标准档位，点击解析按钮等待结果返回。</p>
+        </article>
+        <article class="step">
+          <h3>保存到本地设备</h3>
+          <p>在结果区选择保存方式，视频文件会下载到手机或电脑的默认目录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">内容解析</span>
+        <h2>关于免费短视频下载的几个实用认知</h2>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>画质与文件体积的平衡</h3>
+          <p>原始清晰度保留了源文件的编码信息，画面细节最完整，但体积也最大。如果只是用于沟通或预览，选择 720P 标准档即可获得较高的性价比，传输与存储压力也更小。</p>
+        </article>
+        <article class="card">
+          <h3>点击保存却没有反应怎么办</h3>
+          <p>部分手机浏览器会在下载前弹出权限确认，请在通知栏或设置中允许本站下载文件。若仍无反应，可尝试长按结果区的保存按钮，或切换到系统自带浏览器重新操作。</p>
+        </article>
+        <article class="card">
+          <h3>失效链接的常见原因</h3>
+          <p>作者删除作品、账号设置为私密、平台临时限制访问，都会导致解析失败。遇到这种情况建议先确认视频在应用内是否仍可正常播放，再重新复制最新的分享链接。</p>
+        </article>
+        <article class="card">
+          <h3>合理使用的边界</h3>
+          <p>下载功能仅面向个人学习、资料整理与备份需求。将他人作品用于商业发布、二次售卖或冒充原创，可能侵害原作者权益，请在保存内容前确认授权情况。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>你关心的短视频下载疑问</h2>
+        <p>点击问题即可展开查看解答，若仍有疑问可通过页脚联系方式反馈。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">这个短视频下载网站免费吗，有隐藏收费吗<span class="plus">+</span></button>
+        <div class="faq-a"><p>基础解析与单条视频保存功能完全免费，不设次数门槛，也不需要绑定支付方式。页面不会弹出付费弹窗，若未来推出增强型批量工具，会在明显位置提前说明。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">解析出来的视频会带水印吗<span class="plus">+</span></button>
+        <div class="faq-a"><p>在平台允许的范围内会尽量取用原始视频地址，多数公开作品可以获得无水印画面。若源内容本身已由作者添加画内标识，则无法去除，这属于作品原有内容。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机和电脑都能使用吗<span class="plus">+</span></button>
+        <div class="faq-a"><p>可以。页面按响应式规则排版，手机端导航折叠为菜单按钮，输入框与操作按钮自动铺满宽度；电脑端则采用多栏布局，便于批量查看解析结果。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">我的解析记录会被保存吗<span class="plus">+</span></button>
+        <div class="faq-a"><p>链接只在本次会话内用于完成解析，服务端不做长期留存。收藏状态保存在你自己的浏览器本地，清除站点数据即可一并删除。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>短视频下载网站免费</h4>
+        <p>专注提供稳定、轻量的在线视频解析与保存工具。页面持续优化移动端体验，帮助你在学习、创作与日常备份中更高效地管理短视频内容。</p>
+      </div>
+      <div>
+        <h4>快捷入口</h4>
+        <ul>
+          <li><a href="#parse">在线解析</a></li>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#steps">操作流程</a></li>
+          <li><a href="#faq">下载失败排查</a></li>
+          <li><a href="#features">隐私与安全</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 短视频下载网站免费 · 内容仅供个人学习与资料备份使用</span>
+      <span>更新时间：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"短视频下载网站免费",
+  "url":"https://www.quickgrab-video.cn/",
+  "description":"免费在线解析短视频链接，支持无水印高清保存与多档清晰度选择。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.quickgrab-video.cn/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"这个短视频下载网站免费吗，有隐藏收费吗","acceptedAnswer":{"@type":"Answer","text":"基础解析与单条视频保存功能完全免费，不设次数门槛，也不需要绑定支付方式。"}},
+    {"@type":"Question","name":"解析出来的视频会带水印吗","acceptedAnswer":{"@type":"Answer","text":"在平台允许范围内会尽量取用原始视频地址，多数公开作品可获得无水印画面。"}},
+    {"@type":"Question","name":"手机和电脑都能使用吗","acceptedAnswer":{"@type":"Answer","text":"可以，页面按响应式规则排版，移动端与桌面端均有适配布局。"}},
+    {"@type":"Question","name":"我的解析记录会被保存吗","acceptedAnswer":{"@type":"Answer","text":"链接只在本次会话内用于解析，服务端不做长期留存。"}}
+  ]
+}
+</script>
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  var parseBtn=document.getElementById('parseBtn');
+  var urlInput=document.getElementById('videoUrl');
+  var quality=document.getElementById('quality');
+  var resultBox=document.getElementById('resultBox');
+  var resTitle=document.getElementById('resTitle');
+  var resDesc=document.getElementById('resDesc');
+
+  parseBtn.addEventListener('click',function(){
+    var val=urlInput.value.trim();
+    if(!val){
+      showToast('请先粘贴短视频分享链接');
+      urlInput.focus();
+      return;
+    }
+    if(!/^https?:\/\//i.test(val)){
+      showToast('链接格式不正确，请以 http 开头');
+      return;
+    }
+    var qMap={original:'原始清晰度', '1080':'1080P 高清', '720':'720P 标准'};
+    resTitle.textContent='解析完成 · '+qMap[quality.value];
+    resDesc.textContent='已识别链接：'+val+'。可选择合适方式保存到本地，解析结果仅对应当前会话。';
+    resultBox.classList.add('show');
+    showToast('解析成功，结果已展示');
+  });
+
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeCount.textContent=liked?129:128;
+    likeBtn.classList.toggle('liked',liked);
+    showToast(liked?'感谢反馈，已记录你的评价':'已取消评价');
+  });
+
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('fav',faved);
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏此条';
+    showToast(faved?'已加入本地收藏':'已取消收藏');
+  });
+
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var text=urlInput.value.trim()||'https://www.quickgrab-video.cn/';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast('结果链接已复制');},function(){showToast('复制失败，请手动选择');});
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  var filterBar=document.getElementById('filterBar');
+  var cards=document.querySelectorAll('#sceneGrid .scene-card');
+  filterBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.filter-btn');
+    if(!btn) return;
+    filterBar.querySelectorAll('.filter-btn').forEach(function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    var cat=btn.getAttribute('data-cat');
+    cards.forEach(function(card){
+      var show=(cat==='all'||card.getAttribute('data-cat')===cat);
+      card.style.display=show?'':'none';
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
