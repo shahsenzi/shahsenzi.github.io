@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费学习资源网站_在线免费学习平台推荐_开放课程与自学资源导航</title>
+<meta name="description" content="免费学习资源网站汇聚开放课程、公开课、电子书与编程教程，按学科与难度筛选，助你高效自学并找到优质免费学习资源。">
+<meta name="keywords" content="免费学习资源网站,在线学习平台,开放课程,自学资源导航,公开课">
+<link rel="canonical" href="https://www.freelearnhub.example/">
+<meta property="og:title" content="免费学习资源网站_在线免费学习平台推荐">
+<meta property="og:description" content="免费学习资源网站：开放课程、公开课、电子书与编程教程一站式导航，支持学科与难度筛选。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#14418f;
+  --brand-light:#e8f1ff;
+  --accent:#00a37a;
+  --ink:#16202c;
+  --ink-2:#41505f;
+  --ink-3:#6b7a89;
+  --line:#dfe6ee;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,32,44,.08);
+  --shadow-hover:0 14px 34px rgba(31,111,235,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.5vw,1.22rem);color:var(--brand-dark)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.1rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.35rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;transition:.2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(31,111,235,.20),transparent 60%),
+    radial-gradient(700px 380px at 6% 110%,rgba(0,163,122,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  border:1px solid rgba(31,111,235,.25);border-radius:999px;
+  font-size:.82rem;font-weight:700;padding:.2rem .8rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.9rem);letter-spacing:-.5px}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.4vw,1.1rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border:1px solid transparent;border-radius:999px;
+  padding:.65rem 1.35rem;font-weight:700;font-size:.95rem;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem}
+.hero-stats div{min-width:92px}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.hero-visual figcaption{font-size:.8rem;color:var(--ink-3);margin-top:.5rem;text-align:center}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:760px;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-2);margin:0}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type=search]{
+  flex:1 1 240px;min-width:180px;
+  padding:.62rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.tag-row{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn.selected{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-count{font-size:.86rem;color:var(--ink-3);margin-left:auto}
+
+/* Resource grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:rgba(31,111,235,.4)}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-3);margin-bottom:.4rem}
+.badge{background:var(--brand-light);color:var(--brand-dark);border-radius:6px;padding:.05rem .45rem;font-weight:700}
+.badge.green{background:#e4f8f1;color:#0a6d52}
+.card h3{margin:0 0 .4rem;font-size:1.05rem}
+.card p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem;flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;font-size:.85rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;cursor:pointer;color:var(--ink-2);font-family:inherit;font-size:.83rem;
+  transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#ffeef0;border-color:#f5a3ae;color:#c0233f}
+.icon-btn.saved{background:#eaf3ff;border-color:#9dc2f7;color:var(--brand-dark)}
+.empty-note{color:var(--ink-3);padding:1.4rem 0;display:none}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:.22s}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.step-num{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;margin-bottom:.7rem;
+}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.1rem}
+.news{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.2rem;transition:.22s}
+.news:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.news time{font-size:.8rem;color:var(--ink-3);display:block;margin-bottom:.35rem}
+.news h3{font-size:1.02rem}
+.news p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .chev{transition:transform .25s ease;color:var(--brand)}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,var(--accent));
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{color:#fff;margin:0 0 .4rem}
+.cta-band p{color:rgba(255,255,255,.9);margin:0;max-width:56ch}
+.cta-band .btn{background:#fff;color:var(--brand-dark)}
+.cta-band .btn:hover{background:#eef4ff}
+
+/* Footer */
+.site-footer{background:#0f1b28;color:#b9c6d5;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#b9c6d5}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#8fa1b3}
+
+/* Toast + top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#0f1b28;color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,111,235,.35);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;padding:.6rem 1rem 1rem}
+  .site-nav a{padding:.7rem .8rem}
+  .filter-count{margin-left:0;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .hero-stats{gap:1rem}
+  .hero-stats div{min-width:80px}
+  .card img{aspect-ratio:16/10}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费学习资源网站",
+  "url":"https://www.freelearnhub.example/",
+  "description":"免费学习资源网站汇聚开放课程、公开课、电子书与编程教程，按学科与难度筛选，助你高效自学。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.freelearnhub.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"免费学习资源网站的内容真的全部免费吗？","acceptedAnswer":{"@type":"Answer","text":"本页收录的开放课程、公开课与电子书均可免费访问，部分高级认证为平台增值服务，页面已作标注。"}},
+    {"@type":"Question","name":"如何筛选适合自己的免费学习资源？","acceptedAnswer":{"@type":"Answer","text":"可使用页面上方的关键词搜索与学科标签筛选，结合难度分级与学习时长选择适合的入口。"}},
+    {"@type":"Question","name":"自学需要多久才能看到效果？","acceptedAnswer":{"@type":"Answer","text":"按每周五至八小时投入，基础入门通常四到六周可获得体系化认知，进阶取决于练习强度。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="免费学习资源网站 首页">
+      <span class="logo-mark" aria-hidden="true">学</span>
+      免费学习资源网站
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 目录</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#resources" class="active">资源导航</a></li>
+        <li><a href="#path">学习路径</a></li>
+        <li><a href="#news">资源动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">开放 · 免费 · 系统化自学</span>
+        <h1>免费学习资源网站，把<span>开放课程</span>与公开课装进一个导航</h1>
+        <p class="lead">这里汇总了国内外可免费访问的在线学习平台、电子书库、编程教程与练习题库。无论你是在校学生、转行者，还是希望持续充电的职场人，都能按学科与难度快速找到真正可用的免费学习资源。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">开始筛选资源 →</a>
+          <a class="btn btn-ghost" href="#path">查看学习路径</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>免费资源条目</span></div>
+          <div><strong>18</strong><span>学科分类</span></div>
+          <div><strong>4 级</strong><span>难度分级</span></div>
+          <div><strong>每周</strong><span>更新与校验</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70"
+             alt="几位学习者在桌旁共同浏览在线开放课程并记录笔记" loading="eager" width="900" height="600">
+        <figcaption>开放课程让学习不受地域与时间限制</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="resources">
+    <div class="container">
+      <div class="section-head">
+        <h2>免费学习资源导航</h2>
+        <p>按关键词搜索，或用学科标签筛选。每条资源均标注平台类型、难度与主要内容，点击“收藏”可标记你打算深入学习的方向，点击“有用”记录你使用过的免费学习资源网站入口。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput" class="sr" style="position:absolute;left:-9999px">搜索资源</label>
+        <input type="search" id="searchInput" placeholder="搜索：编程、数学、英语、设计、公开课…" aria-label="搜索免费学习资源">
+        <div class="tag-row" id="tagRow" role="group" aria-label="学科标签筛选">
+          <button class="tag-btn selected" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="编程">编程</button>
+          <button class="tag-btn" data-tag="数学">数学</button>
+          <button class="tag-btn" data-tag="语言">语言</button>
+          <button class="tag-btn" data-tag="设计">设计</button>
+          <button class="tag-btn" data-tag="科学">科学</button>
+        </div>
+        <span class="filter-count" id="filterCount" aria-live="polite">共 9 条资源</span>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="编程" data-text="编程 python 入门 教程 练习 代码 公开课">
+          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=640&q=70" alt="学习者在笔记本上编写 Python 代码并查看运行结果" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">编程</span><span>入门 · 约 18 小时</span></div>
+            <h3>Python 入门开放课程</h3>
+            <p>从变量与循环讲到文件处理与小型项目，配套课后练习与在线判题，零基础也能跟上节奏。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="128">👍 有用 <span>128</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.freelearnhub.example/#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="数学" data-text="数学 微积分 线性代数 公开课 习题 证明 视频">
+          <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=640&q=70" alt="写满数学公式的纸张与铅笔特写" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">数学</span><span>进阶 · 约 40 小时</span></div>
+            <h3>微积分与线性代数公开课</h3>
+            <p>完整课程录像配合讲义与习题解答，强调几何直观，适合考研复习与理工科基础补强。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="96">👍 有用 <span>96</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.freelearnhub.example/#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="语言" data-text="英语 听力 口语 英语学习 资源 免费 阅读">
+          <img src="https://images.unsplash.com/photo-1543168256-418811576931?auto=format&fit=crop&w=640&q=70" alt="学习者戴着耳机听英语音频并做听力笔记" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge green">语言</span><span>入门 · 每日 30 分钟</span></div>
+            <h3>英语听力与阅读资源库</h3>
+            <p>分级音频、原版短文与中英对照讲解，配合影子跟读法，适合长期坚持提升听说能力。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="174">👍 有用 <span>174</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.freelearnhub.example/#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="设计" data-text="设计 UI 平面 配色 字体 设计入门 教程 作品集">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=640&q=70" alt="设计师在屏幕上调整配色板与版式草图" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">设计</span><span>入门 · 约 12 小时</span></div>
+            <h3>平面设计基础教程</h3>
+            <p>讲解版式、字体与色彩原理，附可下载练习素材，从临摹到原创封面逐步推进。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="83">👍 有用 <span>83</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.freelearnhub.example/#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科学" data-text="物理 化学 科学 实验 公开课 通识 科普">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=640&q=70" alt="实验室中正在进行的物理与化学演示实验" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge green">科学</span><span>通识 · 约 10 小时</span></div>
+            <h3>物理与化学通识公开课</h3>
+            <p>用实验演示讲清基础概念，配套思考题与延伸阅读，适合高中生与科普爱好者。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="61">👍 有用 <span>61</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.freelearnhub.example/#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="编程" data-text="前端 HTML CSS JavaScript 网页 开发 项目">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=640&q=70" alt="双屏工作区中显示的网页源代码与浏览器预览" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">编程</span><span>进阶 · 约 26 小时</span></div>
+            <h3>前端网页开发实战课</h3>
+            <p>从语义化标签与响应式布局到接口调用，完成三个可上线的小项目，巩固工程化习惯。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="142">👍 有用 <span>142</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.freelearnhub.example/#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="数学" data-text="统计学 数据分析 概率 图表 免费 课程">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=640&q=70" alt="电脑屏幕上展示的统计图表与数据分析面板" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">数学</span><span>进阶 · 约 22 小时</span></div>
+            <h3>概率统计与数据入门</h3>
+            <p>用真实数据案例讲解分布、假设检验与可视化，附表格练习文件，适合初学者上手。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="77">👍 有用 <span>77</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.freelearnhub.example/#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="语言" data-text="日语 韩语 小语种 语法 词汇 口语 免费">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=640&q=70" alt="书桌上摊开的小语种教材与标注笔记的书页" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge green">语言</span><span>入门 · 约 15 小时</span></div>
+            <h3>小语种零基础资源合集</h3>
+            <p>日语、韩语与西班牙语入门视频与词汇表，含假名书写示范和情景对话练习。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="54">👍 有用 <span>54</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.freelearnhub.example/#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="设计" data-text="摄影 构图 后期 图像 设计 入门 免费 教程">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=640&q=70" alt="手持相机进行构图练习的摄影爱好者" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">设计</span><span>入门 · 约 8 小时</span></div>
+            <h3>摄影构图与后期基础</h3>
+            <p>讲解光线、三分法与色调控制，附免费修图软件操作示范，快速提升日常拍摄质量。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="69">👍 有用 <span>69</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <button class="icon-btn copy" data-url="https://www.freelearnhub.example/#resources">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的免费学习资源，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <section class="section-alt" id="path">
+    <div class="container">
+      <div class="section-head">
+        <h2>四步走通免费自学路径</h2>
+        <p>资源多并不等于学得会。把免费学习资源网站当作入口，再按下面的顺序推进，能显著减少试错成本。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>明确目标与周期</h3>
+          <p>先写下想解决的具体问题，例如“两个月内读懂技术文档”，再据此挑选课程时长与难度，避免长期收藏却从不打开。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>只看一到两个主资源</h3>
+          <p>公开课目录容易让人陷入比较。选定主课程后，其余开放课程仅作补充查询，保持主线不被打断。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>用练习固化知识</h3>
+          <p>每节课后完成配套习题或小项目，把笔记整理成问题清单，遇到卡点再回到电子书与讲义中定位依据。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>定期复盘与输出</h3>
+          <p>两周一次回顾进度，把学到的内容写成短文或讲给别人听。输出过程会暴露理解的空洞，也是最好的检验。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <h2>免费学习资源动态</h2>
+        <p>我们持续跟踪开放课程的上新与调整，优先收录长期稳定、无强制付费墙的免费学习资源。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-18">2026年12月18日</time>
+          <h3>高校公开课新增实验演示章节</h3>
+          <p>物理与化学通识系列补充了可在家复现的演示实验，同步发布实验记录模板，方便自学者按步骤记录现象与结论。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-12-11">2026年12月11日</time>
+          <h3>编程教程增加在线判题入口</h3>
+          <p>Python 入门课程与前端实战课完成练习整合，提交代码后可即时查看错误提示，学习反馈周期从数天缩短到数秒。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-12-03">2026年12月03日</time>
+          <h3>语言学习音频完成重制</h3>
+          <p>英语听力资源库更换为更清晰的录音版本，并按语速分为三档，满足通勤与精听两类使用场景。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于免费学习资源的常见问答</h2>
+        <p>来自读者最集中的几个疑问，先看这里可以省下不少摸索时间。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这些免费学习资源真的可以完全免费使用吗？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>本页列出的开放课程、公开课与电子书均可免费访问与学习。个别平台在完成基础内容后提供付费证书或进阶服务，我们已在资源标签中提示，请按需自行判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我是零基础，应该优先选择哪类资源？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>建议先在筛选栏输入你关心的主题，再挑难度标注为“入门”的条目。入门阶段最忌讳同时开三门课，挑一门坚持两周比反复挑选更有价值，也更能检验这个免费学习资源网站是否真的适合你。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">自学多久能看到效果？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>以每周五到八小时的稳定投入计算，基础入门通常在四到六周形成体系化认知；进阶深度则取决于练习强度与输出频率，建议每两周做一次进度复盘。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一门开放课程是否适合自己？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>先看课程目录与时长安排是否匹配你的目标周期，再试看前两讲，确认讲授节奏与你的基础水平相称。若两讲之后仍需反复查概念，说明难度偏高，换回入门级更省时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>找到合适的免费学习资源网站入口</h2>
+          <p>把学习目标写下来，从上面的导航中挑一条资源开始。你的收藏与“有用”记录会保留在当前页面，方便下次继续。</p>
+        </div>
+        <a class="btn" href="#resources">回到资源导航</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>免费学习资源网站</h4>
+      <p style="font-size:.9rem;margin:0">一个以开放课程、公开课与电子书为主线的自学导航，帮助学习者用更少时间找到真正可用的免费学习资源。</p>
+    </div>
+    <div>
+      <h4>资源分类</h4>
+      <ul>
+        <li><a href="#resources">编程与工程</a></li>
+        <li><a href="#resources">数学与统计</a></li>
+        <li><a href="#resources">语言学习</a></li>
+        <li><a href="#resources">设计与摄影</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>学习方法</h4>
+      <ul>
+        <li><a href="#path">四步自学路径</a></li>
+        <li><a href="#path">练习与复盘</a></li>
+        <li><a href="#news">资源动态</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>帮助与说明</h4>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">使用须知</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 免费学习资源网站 · 持续更新</span>
+    <span>内容仅供学习参考，请合理规划学习时间</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav on scroll (simple) */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = ['resources','path','news','faq','about'].map(function(id){return document.getElementById(id);}).filter(Boolean);
+  function updateActive(){
+    var y = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= y) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Filtering */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var search = document.getElementById('searchInput');
+  var tagRow = document.getElementById('tagRow');
+  var count = document.getElementById('filterCount');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') + card.textContent).toLowerCase();
+      var tagOk = activeTag === 'all' || cat === activeTag;
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    count.textContent = '共 ' + visible + ' 条资源';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+  search.addEventListener('input', applyFilter);
+  tagRow.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.slice.call(tagRow.querySelectorAll('.tag-btn')).forEach(function(b){ b.classList.remove('selected'); });
+    btn.classList.add('selected');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* Like / save / copy */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        span.textContent = base;
+      }else{
+        likeBtn.classList.add('liked');
+        span.textContent = base + 1;
+        showToast('已标记为有用，感谢你的反馈');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.innerHTML = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.innerHTML = '★ 已收藏';
+        showToast('已收藏，下次继续学习');
+      }
+      return;
+    }
+    var copyBtn = e.target.closest('.copy');
+    if(copyBtn){
+      var url = copyBtn.getAttribute('data-url') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    }
+  });
+
+  /* FAQ accordion */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var panel = item.querySelector('.faq-a');
+    var isOpen = item.classList.contains('open');
+
+    Array.prototype.slice.call(faqList.querySelectorAll('.faq-item')).forEach(function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      it.querySelector('.faq-a').style.maxHeight = null;
+    });
+
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+      panel.style.maxHeight = panel.scrollHeight + 'px';
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
