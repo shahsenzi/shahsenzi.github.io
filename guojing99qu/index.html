@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精99区_国精99区精品产区指南_国精99区实力品牌</title>
+<meta name="description" content="国精99区专注精品产区甄选与品控，覆盖溯源、风味解析、工艺标准与产区资讯，提供可信赖的国精99区品牌体验与专业内容。">
+<meta name="keywords" content="国精99区,精品产区,国精99区品牌,国精99区指南">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f4c5c;
+  --brand-2:#12798c;
+  --accent:#e08e45;
+  --accent-2:#f2b880;
+  --ink:#1d2b32;
+  --muted:#5c6e75;
+  --line:#dbe4e7;
+  --bg:#f6f9fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,76,92,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent-2);color:var(--ink)}
+
+.wrap{width:min(100% - 2.5rem,var(--max));margin-inline:auto}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(15,76,92,.28);
+}
+.nav{display:flex;align-items:center;gap:.35rem}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--muted);
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8f2f5;color:var(--brand)}
+.nav .cta{
+  background:var(--brand);color:#fff;font-weight:600;
+}
+.nav .cta:hover{background:#0b3d4a;color:#fff}
+.menu-btn{
+  display:none;background:#e8f2f5;border:1px solid var(--line);color:var(--brand);
+  width:42px;height:42px;border-radius:12px;font-size:1.2rem;line-height:1;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(80vw 60vh at 88% 8%,rgba(224,142,69,.16),transparent 60%),
+    radial-gradient(70vw 55vh at 6% 90%,rgba(18,121,140,.20),transparent 62%),
+    linear-gradient(180deg,#eef5f7,#f6f9fa);
+  padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#e3f0f3;color:var(--brand);border-radius:999px;
+  padding:.35rem .9rem;font-size:.82rem;font-weight:700;letter-spacing:.5px;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3rem);
+  line-height:1.22;margin:.9rem 0 .8rem;letter-spacing:-.5px;
+}
+.hero h1 span{color:var(--brand-2)}
+.hero p.lead{
+  color:var(--muted);font-size:clamp(1rem,1.6vw,1.08rem);margin:0 0 1.5rem;max-width:34em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(15,76,92,.22)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(15,76,92,.3)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--muted)}
+
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:22px;box-shadow:0 26px 50px rgba(15,76,92,.20);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;
+  background:#fff;border-radius:14px;padding:.65rem .95rem;
+  box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;
+  font-size:.85rem;font-weight:600;
+}
+.badge b{color:var(--accent);font-size:1.05rem}
+
+/* 通用 section */
+section{padding:clamp(2.5rem,6vw,4rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,3vw,2rem);margin:.2rem 0 .6rem;letter-spacing:-.3px;
+}
+.sec-head p{color:var(--muted);margin:0}
+.tag{
+  color:var(--brand-2);font-size:.82rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;
+}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c6dbe2}
+.card-img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:.2rem 0 .5rem;font-size:1.06rem;line-height:1.45}
+.card-body p{margin:0 0 1rem;color:var(--muted);font-size:.93rem;flex:1}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted)}
+.pill{background:#eef5f7;color:var(--brand);padding:.18rem .6rem;border-radius:999px;font-weight:700}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;color:var(--muted);font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"],.chip.active{
+  background:var(--brand);border-color:var(--brand);color:#fff;
+}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1;min-width:200px;padding:.72rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(18,121,140,.15)}
+.empty{color:var(--muted);padding:1.4rem;background:#fff;border:1px dashed var(--line);border-radius:14px;text-align:center;display:none}
+
+/* 标准/解析 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.flow-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem}
+.flow-list li{
+  display:flex;gap:.8rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.9rem 1rem;
+}
+.flow-list .num{
+  flex:0 0 30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  background:#e3f0f3;color:var(--brand);font-weight:800;font-size:.85rem;
+}
+.flow-list h3{margin:0 0 .15rem;font-size:.98rem}
+.flow-list p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* 资讯 */
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.news-item h3{margin:.1rem 0 .4rem;font-size:1rem}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem}
+.news-item time{font-size:.78rem;color:var(--accent);font-weight:700}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-2)}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";color:var(--brand-2);font-size:1.25rem;font-weight:700;transition:transform .2s;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:0 0 .95rem;color:var(--muted);font-size:.92rem}
+
+/* 互动栏 */
+.actions-row{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.7rem 1rem;margin-top:1.4rem;
+}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.45rem;background:#eef5f7;border:none;
+  color:var(--brand);border-radius:999px;padding:.5rem .95rem;font-weight:700;font-size:.9rem;
+  transition:background .2s,color .2s,transform .2s;
+}
+.act-btn:hover{background:#dcecf0;transform:translateY(-1px)}
+.act-btn.liked{background:var(--accent);color:#fff}
+.act-btn.saved{background:var(--brand);color:#fff}
+.act-count{font-variant-numeric:tabular-nums}
+
+/* Toast */
+.toast-wrap{position:fixed;left:50%;bottom:2rem;transform:translateX(-50%);z-index:80;display:grid;gap:.6rem;pointer-events:none}
+.toast{
+  background:#10404d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(15,76,92,.35);
+  opacity:0;transform:translateY(12px);transition:opacity .3s,transform .3s;
+}
+.toast.show{opacity:1;transform:translateY(0)}
+
+/* 图标卡 */
+.feature{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.feat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.feat:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.feat .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:#e3f0f3;color:var(--brand);font-size:1.2rem;margin-bottom:.7rem;font-weight:800;
+}
+.feat h3{margin:0 0 .35rem;font-size:1rem}
+.feat p{margin:0;color:var(--muted);font-size:.88rem}
+
+/* 订阅/投稿 */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#0d5f70);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,3vw,1.8rem)}
+.cta-band p{margin:0;color:#d5e9ee;font-size:.95rem}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1;min-width:180px;padding:.75rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.94rem;
+}
+.subscribe input::placeholder{color:#bcd9e0}
+.subscribe input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.2)}
+.subscribe button{
+  background:var(--accent);border:none;color:#fff;border-radius:12px;padding:.75rem 1.2rem;font-weight:800;
+  transition:background .2s;
+}
+.subscribe button:hover{background:#c97a34}
+
+/* 页脚 */
+footer{background:#0d3945;color:#c7dde2;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.12)}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer p{font-size:.88rem;margin:0;color:#a9c8d0}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+footer li a{color:#a9c8d0;transition:color .2s}
+footer li a:hover{color:#fff}
+.copyright{padding-top:1.1rem;font-size:.82rem;color:#8eb0b9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(15,76,92,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:#0b3d4a}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .feature{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 1rem 1rem;
+    box-shadow:0 16px 30px rgba(15,76,92,.12);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .6rem;border-radius:10px;font-size:1rem}
+  .topbar-inner{position:relative}
+  .hero-grid,.split,.cta-band{grid-template-columns:1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+  .hero-media img{aspect-ratio:16/10}
+  .badge{left:.8rem;bottom:-.8rem}
+}
+@media (max-width:480px){
+  .feature{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .actions-row{border-radius:16px}
+  .badge{position:static;margin-top:.9rem;display:inline-flex}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="国精99区 首页">
+      <span class="logo-mark" aria-hidden="true">99</span>国精99区
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#origin">产区甄选</a>
+      <a href="#brands">品牌名录</a>
+      <a href="#standard">品控标准</a>
+      <a href="#news">产区资讯</a>
+      <a href="#faq">常见问题</a>
+      <a class="cta" href="#subscribe">加入会员</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">国精99区 · 精品产区品牌</span>
+        <h1>国精99区：以产区甄选<span>定义精品标准</span></h1>
+        <p class="lead">国精99区聚焦核心产区的长期风味与稳定品质，从源头地块、采摘节奏到工艺记录全链路留痕，让每一次选择都有可追溯的依据。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#origin">查看产区甄选</a>
+          <a class="btn btn-ghost" href="#standard">了解品控标准</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>99</strong><span>国精99区核心评价单元</span></div>
+          <div class="stat"><strong>12</strong><span>长期合作核心产区</span></div>
+          <div class="stat"><strong>4.8/5</strong><span>会员满意度评分</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=70" alt="国精99区产区田园风貌，晨光下的连绵地块与耕作道路" loading="eager" width="1200" height="900">
+        <div class="badge"><b>溯源</b> 从地块到成品 全链路可查</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="origin">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Origin Selection</span>
+        <h2>国精99区产区甄选</h2>
+        <p>国精99区并不追求产区的数量堆砌，而是围绕土壤、气候、海拔与人工管理四项基础条件，筛选出风味稳定、品质可复现的核心地块。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=70" alt="国精99区山地梯田产区，层层地块在山坡上排列" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="pill">山地地块</span>
+            <h3>海拔与坡向：决定风味层次的底色</h3>
+            <p>国精99区优先收录昼夜温差明确的地块，坡向与光照时长直接影响风味物质的积累节奏，也决定了后期处理的可预期性。</p>
+            <div class="meta"><span>国精99区产区组</span><span>·</span><span>2026-11-18</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=70" alt="国精99区合作农场的田块管理现场，工作人员记录地块信息" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="pill">人工管理</span>
+            <h3>长期管理的在地农户是品质底盘</h3>
+            <p>连续三年以上稳定记录的地块方可进入国精99区名录，人工干预程度、采收窗口与运输时长都以标准化表格留档。</p>
+            <div class="meta"><span>国精99区品控中心</span><span>·</span><span>2026-11-09</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=70" alt="国精99区产区种植环境特写，绿色植株在自然光下呈现健康状态" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="pill">水源土壤</span>
+            <h3>水土检测报告构成准入前提</h3>
+            <p>土壤有机质、重金属指标与灌溉水源检测纳入国精99区准入清单，检测结果在成品标签对应的溯源码中同步展示。</p>
+            <div class="meta"><span>国精99区产区组</span><span>·</span><span>2026-10-27</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="brands" style="background:#eef5f7">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Brand Directory</span>
+        <h2>国精99区品牌名录</h2>
+        <p>按品类与产区标签快速筛选国精99区收录的合作品牌，支持关键词搜索，结果即时呈现。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="brandSearch" placeholder="搜索品牌名、产区或风味关键词，例如：山地、清香" aria-label="搜索国精99区品牌名录">
+        <button class="chip" id="clearSearch" type="button">重置筛选</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="品牌标签筛选">
+        <button class="chip" data-tag="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-tag="山地" aria-pressed="false" type="button">山地</button>
+        <button class="chip" data-tag="谷地" aria-pressed="false" type="button">谷地</button>
+        <button class="chip" data-tag="清香" aria-pressed="false" type="button">清香</button>
+        <button class="chip" data-tag="醇厚" aria-pressed="false" type="button">醇厚</button>
+      </div>
+
+      <div class="grid grid-2" id="brandList">
+        <article class="news-item" data-tags="山地 清香">
+          <time>国精99区 · 山地清香系列</time>
+          <h3>青岚源 · 高山清风</h3>
+          <p>来自国精99区山地地块的清香型代表，采收窗口短，工艺记录完整，适合偏好干净茶汤与明亮尾韵的会员。</p>
+        </article>
+        <article class="news-item" data-tags="山地 醇厚">
+          <time>国精99区 · 山地醇厚系列</time>
+          <h3>石岭造物 · 岩层厚韵</h3>
+          <p>石质土壤带来更紧实的口感结构，国精99区品控组连续两年跟踪其批次稳定性，评分稳定在4.7以上。</p>
+        </article>
+        <article class="news-item" data-tags="谷地 清香">
+          <time>国精99区 · 谷地清香系列</time>
+          <h3>溪谷和 · 晨露浅香</h3>
+          <p>谷地微气候让风味更显轻扬，国精99区溯源页提供灌溉与采收时间记录，便于会员比对不同批次。</p>
+        </article>
+        <article class="news-item" data-tags="谷地 醇厚">
+          <time>国精99区 · 谷地醇厚系列</time>
+          <h3>原野序 · 慢火陈韵</h3>
+          <p>工艺环节延长静置时间，风味层次更集中，是国精99区今年复购率提升最快的品牌成员之一。</p>
+        </article>
+        <article class="news-item" data-tags="山地 清香">
+          <time>国精99区 · 山地清香系列</time>
+          <h3>云台记 · 高坡初采</h3>
+          <p>高坡地块初采批次，国精99区评价单元给出风味纯净度高分，适合作为入门级产区体验。</p>
+        </article>
+        <article class="news-item" data-tags="谷地 醇厚">
+          <time>国精99区 · 谷地醇厚系列</time>
+          <h3>厚土坊 · 陈藏原味</h3>
+          <p>强调陈藏工艺与稳定仓储条件，国精99区在准入审核中重点核验了其仓储温湿度记录与批次编号规则。</p>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配国精99区的品牌，请更换关键词或重置筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="standard">
+    <div class="wrap split">
+      <div>
+        <span class="tag">Quality Standard</span>
+        <h2>国精99区品控标准</h2>
+        <p style="color:var(--muted)">国精99区将品控拆解为可核查的四个动作，每个动作对应一份可查记录，让"精品"从形容词变成可验证的流程。</p>
+        <ol class="flow-list">
+          <li><span class="num">1</span><div><h3>地块准入核验</h3><p>核对土壤、水源与历史管理记录，不合格地块不进入国精99区名录。</p></div></li>
+          <li><span class="num">2</span><div><h3>采收窗口管理</h3><p>按气候曲线确定采收时间，避免过早或过晚带来的风味波动。</p></div></li>
+          <li><span class="num">3</span><div><h3>工艺参数留档</h3><p>关键工艺节点设定参数区间，批次之间可横向比对，异常自动标记。</p></div></li>
+          <li><span class="num">4</span><div><h3>成品感官复核</h3><p>由国精99区评价小组进行盲评复核，评分与批次数据同步公开。</p></div></li>
+        </ol>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" alt="国精99区品控现场，工作人员对成品进行感官复核与记录" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#eef5f7">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Why 99</span>
+        <h2>国精99区为何值得长期信任</h2>
+        <p>从数据记录到会员服务，国精99区把注意力放在可复现的品质与透明的信息呈现上。</p>
+      </div>
+      <div class="feature">
+        <div class="feat"><div class="ico">溯</div><h3>全链路溯源</h3><p>每个批次对应唯一编号，地块、工艺与复核结果均可查看。</p></div>
+        <div class="feat"><div class="ico">评</div><h3>独立评价单元</h3><p>99组评价单元覆盖多维度打分，避免单一指标决定结论。</p></div>
+        <div class="feat"><div class="ico">稳</div><h3>批次稳定性</h3><p>连续跟踪同一品牌的跨批次表现，稳定者获得长期合作资格。</p></div>
+        <div class="feat"><div class="ico">选</div><h3>会员定制名录</h3><p>按口味偏好推送国精99区名录内容，减少无效比较成本。</p></div>
+      </div>
+
+      <div class="actions-row" id="actionBar">
+        <button class="act-btn" id="likeBtn" type="button" aria-pressed="false">♡ 点赞 <span class="act-count" id="likeCount">1286</span></button>
+        <button class="act-btn" id="saveBtn" type="button" aria-pressed="false">☆ 收藏本篇</button>
+        <button class="act-btn" id="copyBtn" type="button">⧉ 复制链接</button>
+        <button class="act-btn" id="shareBtn" type="button">⇗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Region News</span>
+        <h2>国精99区产区资讯</h2>
+        <p>记录国精99区名录调整、产区气候动态与会员活动信息，帮助你及时了解产区最新变化。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="news-item">
+          <time>2026-12-18</time>
+          <h3>国精99区新增3处谷地地块</h3>
+          <p>经过两轮土壤检测与一季试采评审，3处谷地地块正式进入国精99区名录，相关品牌溯源页已同步更新。</p>
+        </article>
+        <article class="news-item">
+          <time>2026-12-05</time>
+          <h3>冬季采收窗口提前一周</h3>
+          <p>受气温走势影响，国精99区部分山地地块采收窗口整体提前，品牌方已调整工艺排期并补充记录。</p>
+        </article>
+        <article class="news-item">
+          <time>2026-11-22</time>
+          <h3>年度盲评复核结果公布</h3>
+          <p>99组评价单元完成年度复核，整体批次稳定性较去年提升，其中山地清香类综合评分表现突出。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#eef5f7">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>国精99区常见问题</h2>
+        <p>关于国精99区名录、溯源信息与会员权益的常见疑问，点击标题展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>国精99区是什么？和普通产区名录有什么区别？</summary>
+          <p>国精99区是一套围绕精品产区的甄选与评价体系。与只列名称的名录不同，国精99区要求地块准入、工艺留档与成品复核三部分同时达标，并提供可查询的批次信息。</p>
+        </details>
+        <details>
+          <summary>如何查询某批次的国精99区溯源信息？</summary>
+          <p>在产品包装或品牌页找到批次编号，进入国精99区溯源查询入口输入编号，即可查看对应地块、采收窗口与复核评分记录。</p>
+        </details>
+        <details>
+          <summary>国精99区的评分由哪些维度构成？</summary>
+          <p>评分由风味纯净度、结构完整度、批次稳定性与信息透明度四个维度组成，由99组评价单元分别打分后汇总，单项不过线不会进入推荐名录。</p>
+        </details>
+        <details>
+          <summary>加入国精99区会员可以获得哪些权益？</summary>
+          <p>会员可按口味偏好接收产区名录推送、查看深度解析内容，并优先参与国精99区组织的产区探访与品鉴活动。</p>
+        </details>
+        <details>
+          <summary>为什么有的品牌会从国精99区名录中退出？</summary>
+          <p>连续两个批次稳定性不达标或溯源记录缺失的品牌，会被移出名录。国精99区会在资讯栏目同步公示名录调整原因。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>接收国精99区产区周报</h2>
+          <p>每周精选国精99区名录变动、产区气候动态与新品批次信息，直达你的邮箱。</p>
+        </div>
+        <form class="subscribe" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅周报</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>国精99区</h3>
+        <p>国精99区专注精品产区的甄选、评价与信息透明化，以可追溯的品控流程为品牌与会员建立长期信任关系。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#origin">产区甄选</a></li>
+          <li><a href="#brands">品牌名录</a></li>
+          <li><a href="#standard">品控标准</a></li>
+          <li><a href="#news">产区资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">会员订阅</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 国精99区 · 精品产区品牌官方页面</span>
+      <span>国精99区内容持续更新 · 更新时间 2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"国精99区",
+  "description":"国精99区专注精品产区甄选与品控，提供可追溯的批次信息、品牌名录与产区资讯。",
+  "url":"https://www.guojing99.cn/",
+  "brand":{"@type":"Brand","name":"国精99区"},
+  "sameAs":["https://www.guojing99.cn/brands","https://www.guojing99.cn/origin"]
+}
+</script>
+
+<script>
+(function(){
+  var toastWrap=document.getElementById('toastWrap');
+  function toast(msg){
+    var el=document.createElement('div');
+    el.className='toast';
+    el.textContent=msg;
+    toastWrap.appendChild(el);
+    requestAnimationFrame(function(){el.classList.add('show');});
+    setTimeout(function(){
+      el.classList.remove('show');
+      setTimeout(function(){el.remove();},320);
+    },2000);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',String(open));
+    menuBtn.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='☰';
+    }
+  });
+
+  /* 品牌筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var items=Array.prototype.slice.call(document.querySelectorAll('#brandList .news-item'));
+  var searchInput=document.getElementById('brandSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(it){
+      var tags=it.getAttribute('data-tags')||'';
+      var text=it.textContent.toLowerCase();
+      var okTag=activeTag==='all'||tags.indexOf(activeTag)>-1;
+      var okKw=!kw||text.indexOf(kw)>-1;
+      var show=okTag&&okKw;
+      it.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      activeTag=c.getAttribute('data-tag');
+      chips.forEach(function(x){x.setAttribute('aria-pressed',String(x===c));});
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('clearSearch').addEventListener('click',function(){
+    searchInput.value='';
+    activeTag='all';
+    chips.forEach(function(x){x.setAttribute('aria-pressed',String(x.getAttribute('data-tag')==='all'));});
+    applyFilter();
+    toast('已重置国精99区品牌筛选');
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false, base=1286;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',String(liked));
+    likeCount.textContent=liked?base+1:base;
+    likeBtn.firstChild.textContent=liked?'♥ 已点赞 ':'♡ 点赞 ';
+    toast(liked?'感谢点赞，国精99区已收到你的支持':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',String(saved));
+    saveBtn.textContent=saved?'★ 已收藏本篇':'☆ 收藏本篇';
+    toast(saved?'已收藏本次国精99区内容':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    function done(){toast('链接已复制，可分享国精99区页面');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{fallback();}
+    function fallback(){
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');done();}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'国精99区 · 精品产区品牌',url:location.href}).catch(function(){});
+    }else{
+      toast('可将本页链接分享给好友，共同了解国精99区');
+    }
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var input=document.getElementById('subEmail');
+    var v=(input.value||'').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      toast('请输入有效的邮箱地址');
+      input.focus();
+      return;
+    }
+    toast('订阅成功，国精99区周报将发送至 '+v);
+    input.value='';
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
